@@ -66,5 +66,6 @@
     "Crashed? Press R to repair instead of waiting.",
     "Press C to find the camera you drive best with.",
     "The speedo reads in mph: 80 mph is about 130 km/h."
-  ]
+  ],
+  "controls_note": "On a phone or tablet you drive with on-screen touch controls. The keys below are for desktop."
 }

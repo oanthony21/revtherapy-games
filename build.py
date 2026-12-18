@@ -179,6 +179,7 @@ def game_page(g, games):
 
    <section class="sec">
     <h2 class="it">Controls</h2>
+    {f'<p class="cnote">&#128241; {E(g["controls_note"])}</p>' if g.get("controls_note") else ''}
     <div class="keys">
 {keys}
     </div>
