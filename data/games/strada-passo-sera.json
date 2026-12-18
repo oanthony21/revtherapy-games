@@ -1,0 +1,34 @@
+{
+  "slug": "strada-passo-sera",
+  "order": 1,
+  "title": "Strada: Passo Sera",
+  "tagline": "24 km of wet Alpine road, from a mountain lake down to the Italian coast.",
+  "card_pitch": "Wet Alpine roads, brutal crashes, two modes",
+  "genre": "Driving",
+  "view": "3D",
+  "platform": "Desktop",
+  "mobile": false,
+  "price": "Free",
+  "released": "2026-12-13",
+  "creator": { "name": "LexnLin", "url": "https://x.com/LexnLin" },
+  "play_url": "https://strada-passo-sera.lexn8.chatgpt.site/",
+  "images": {
+    "cover": "cover.webp",
+    "shots": ["shot-1.webp", "shot-2.webp", "shot-3.webp"]
+  },
+  "about": [
+    "Strada: Passo Sera starts you at Lago di Sera, an Alpine lake, and points you at the Italian coast 24 km away. The road runs through forest, along rock walls and guardrails and over a cable-stayed bridge across the valley, with the distance to the next landmark counting down on screen.",
+    "There are two ways to drive it. Tour is a free drive at your own pace. Road Race puts you against five other cars, with your position and a timer on screen. You pick your car before you set off, and each one has its own engine sound.",
+    "Crashes aren't just for show. Hit something hard enough and the car crumples, smokes and catches fire. Press R to repair it and get back on the road."
+  ],
+  "controls": [["W", "Accelerate"], ["S", "Brake"], ["A / D", "Steer"], ["C", "Change camera"], ["R", "Repair after a crash"]],
+  "take": "This is the one we'd show anyone who thinks browser games look cheap. The scenery and the wet roads look like a console game, the crashes hit properly hard for something free, and the engines sound good enough to keep the volume up. Several cars and two modes give you a reason to come back after the first run.",
+  "likes": ["Console-level visuals for a free browser game", "Crash damage that looks and feels real", "Several cars and two modes", "Engine sounds and driving feel"],
+  "watch": ["Desktop and keyboard only", "Heavy 3D: an older laptop may struggle", "Speedometer in mph only"],
+  "tips": [
+    "Start in Tour to learn the road before you try Road Race.",
+    "Crashed? Press R to repair instead of waiting.",
+    "Press C to find the camera you drive best with.",
+    "The speedo reads in mph: 80 mph is about 130 km/h."
+  ]
+}
