@@ -1,0 +1,80 @@
+{
+  "slug": "sete-colinas",
+  "order": 2,
+  "title": "Sete Colinas",
+  "tagline": "Free-roam a full-size Lisbon, from the red suspension bridge to the tram lines of the old town.",
+  "card_pitch": "Open-world Lisbon at 1:1 scale, live radio",
+  "genre": "Open world",
+  "view": "3D",
+  "platform": "Desktop",
+  "mobile": false,
+  "price": "Free",
+  "released": "2026-12-01",
+  "creator": {
+    "name": "Gonçalo Canhoto",
+    "url": "https://x.com/goncalo_canhoto"
+  },
+  "play_url": "https://gtalisbon.vercel.app/",
+  "images": {
+    "cover": "cover.webp",
+    "shots": [
+      "shot-1.webp",
+      "shot-2.webp",
+      "shot-3.webp"
+    ]
+  },
+  "about": [
+    "Sete Colinas, \"seven hills\", is a driving simulator set in Lisbon, rebuilt street by street at real scale. You cross the red suspension bridge into the city and drive wherever you like: along the river past Cais do Sodré, through the cobbled streets of Baixa, up towards Alfama and Mouraria.",
+    "There is no race and no timer. Open the map to drop a waypoint, or travel straight to any spot, then drive there at your own pace. Press F to leave the car and walk around, and tune the car radio to live Portuguese stations while you drive.",
+    "The graphics settings go from light to full detail, so you can match the game to what your computer can handle."
+  ],
+  "controls": [
+    [
+      "F",
+      "Get out / walk"
+    ],
+    [
+      "Hold Q",
+      "Choose a radio station"
+    ],
+    [
+      "N",
+      "Next station"
+    ],
+    [
+      "Click",
+      "Set a waypoint on the map"
+    ],
+    [
+      "T",
+      "Travel to the waypoint"
+    ],
+    [
+      "O",
+      "Settings"
+    ],
+    [
+      "Esc",
+      "Back"
+    ]
+  ],
+  "take": "Less a game than a road trip through Lisbon from your desk. The map is huge, the cars feel and sound right, and getting lost in real streets is the whole point. If you know the city, finding places you recognise is half the fun; if you don't, it's a better tour than most videos.",
+  "likes": [
+    "Huge 1:1 map of Lisbon to explore",
+    "Driving feel and engine sound",
+    "Graphics settings for every computer",
+    "Live Portuguese radio in the car"
+  ],
+  "watch": [
+    "About 300 MB to download before you can drive",
+    "Desktop and keyboard only",
+    "Heavy at full detail"
+  ],
+  "tips": [
+    "Let the first download finish on a good connection: it's around 300 MB.",
+    "If it stutters, press O and lower the graphics settings.",
+    "Use the map to jump across town, then drive back the slow way.",
+    "Press F at Praça do Comércio and explore the square on foot."
+  ],
+  "status": "Free · 300 MB download"
+}

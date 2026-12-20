@@ -157,7 +157,7 @@ def game_page(g, games):
      <img class="fill" src="{cover}" alt="{E(g['title'])} cover" width="1280" height="720">
      <div class="ov"><span>Play now &#8599;</span></div>
     </a>
-    <div class="status"><span class="free">{E(g['price'])} &middot; No download</span><span class="dev">{dev}</span></div>
+    <div class="status"><span class="free">{E(g.get('status', g['price'] + ' · No download'))}</span><span class="dev">{dev}</span></div>
     <a class="cta" href="{E(play)}" target="_blank" rel="noopener" data-umami-event="game-play" data-umami-event-game="{g['slug']}">
      <span class="it"><svg viewBox="0 0 24 24" fill="#fff"><path d="M6 4l14 8-14 8z"/></svg>Play now</span>
     </a>
@@ -252,7 +252,7 @@ def index_page(games):
 <header class="hero">
  <img src="/assets/hero.jpg" alt="" fetchpriority="high">
  <div class="wrap">
-  <div class="pill"><span class="it">Free &middot; No download</span></div>
+  <div class="pill"><span class="it">Free &middot; In your browser</span></div>
   <h1 class="it">Driving games</h1>
   <p>The browser driving and racing games we actually rate.</p>
  </div>
