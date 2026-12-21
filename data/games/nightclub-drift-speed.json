@@ -1,0 +1,35 @@
+{
+  "slug": "nightclub-drift-speed",
+  "order": 3,
+  "title": "NightClub: Drift & Speed",
+  "tagline": "Slide through rain-soaked neon streets for points, then chase the leaderboard.",
+  "card_pitch": "Neon drift zones, 16 cars, global leaderboard",
+  "genre": "Drift",
+  "view": "3D",
+  "platform": "Desktop & mobile",
+  "mobile": true,
+  "price": "Free",
+  "released": "2026-11-12",
+  "creator": { "name": "Story91", "url": "https://x.com/Story91_" },
+  "play_url": "https://www.nightclub-driftspeed.xyz/",
+  "images": {
+    "cover": "cover.webp",
+    "shots": ["shot-1.webp", "shot-2.webp", "shot-3.webp"]
+  },
+  "about": [
+    "NightClub: Drift & Speed is a drift game set at night. You pick a car in the garage, 16 of them, from old-school muscle to wide-body tuners, then head out into a wet city lit by neon signs and convenience stores.",
+    "Drift zones and speed zones are spread along each route. Slide through a drift zone to build up points, link the zones together to keep the score climbing, and touch a wall inside a zone and you lose part of what you earned. Each run has stars to unlock, and every time is posted to a worldwide leaderboard where you can race your own best run.",
+    "Tokyo in the rain is only the start: other maps include a snowy mountain road under the northern lights. The graphics settings go from light to very high, so it runs on most computers and on recent phones."
+  ],
+  "controls_note": "On a phone you drive with touch controls. The keys below are for the desktop menus.",
+  "controls": [["← ↑ → ↓", "Move through the menus"], ["Enter", "Confirm"], ["M", "Mute"]],
+  "take": "The best drift feel of any browser game we've tried. The car slides the way you expect it to, the zone scoring makes you want one more run, and the neon city in the rain looks the part. With several maps and 16 cars, there's plenty to come back for.",
+  "likes": ["Drifting that feels properly tuned", "Several cities and maps to explore", "16 cars to choose from", "Graphics settings for every computer"],
+  "watch": ["Needs a recent, powerful phone on mobile", "Full detail needs a strong graphics card"],
+  "tips": [
+    "Stay off the walls inside a drift zone: a hit costs you part of the zone's points.",
+    "Link the zones together to keep the score climbing.",
+    "Lower the graphics in Settings if it stutters, especially on a phone.",
+    "Race your own best run to shave time off each map."
+  ]
+}
