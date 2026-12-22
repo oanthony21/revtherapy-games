@@ -1,0 +1,35 @@
+{
+  "slug": "blackridge-rock-crawler",
+  "order": 7,
+  "title": "Blackridge Rock Crawler",
+  "tagline": "Crawl a lifted 4x4 over six rough trails in a national park, with real low-range, diff locks and a winch.",
+  "card_pitch": "Off-road crawling, winch, diff locks, 6 trails",
+  "genre": "Off-road",
+  "view": "3D",
+  "platform": "Desktop & mobile",
+  "mobile": true,
+  "price": "Free",
+  "released": "2026-12-21",
+  "creator": { "name": "hoohuungyii", "url": "https://rock-crawler-devils-ridge-4wd.hoohuungyii.chatgpt.site/" },
+  "play_url": "https://rock-crawler-devils-ridge-4wd.hoohuungyii.chatgpt.site/",
+  "images": {
+    "cover": "cover.webp",
+    "shots": ["shot-1.webp", "shot-2.webp", "shot-3.webp"]
+  },
+  "about": [
+    "Blackridge Rock Crawler is an off-road game about going slowly over very rough ground. You start from a base camp with a workshop in Blackridge National Park, then take a lifted orange 4x4 onto six trails: red sandstone steps, muddy forest bogs with river crossings, snowy alpine ridges, coastal cliffs, a mining canyon and a hidden valley.",
+    "This is crawling, not racing. You pick your gear range (4H, 4L or Crawl), lock the differentials when the wheels start spinning, drop tyre pressure for grip on rock, and pick your line through every rut. Get stuck or roll over and you use the winch: hook it to a tree, a rock or a ground stake and pull yourself out.",
+    "Each trail has an eight-gate timed run scored out of 1,000 for your line, traction, damage, efficiency and time. There's a practice mode for the hardest sections, ranked leaderboards, and weather and time of day that change the grip."
+  ],
+  "controls_note": "On a phone or tablet you drive with touch sliders. On desktop, the full keyboard layout is under Controls on the game's start screen.",
+  "controls": [],
+  "take": "The most fun off-road game on our list, and the one with the most depth. Choosing a line, locking the diffs and winching yourself out of a ditch feels like the real thing, and it's satisfying every time you crest an obstacle you got stuck on twice. It works well on mobile too.",
+  "likes": ["Very fun off-road driving", "Real mechanics: low range, diff locks, tyre pressure, winch", "Six trails plus free-roam areas", "Works well on mobile"],
+  "watch": ["Slow by design: it's crawling, not racing"],
+  "tips": [
+    "Drop into 4L or Crawl before a steep climb, not halfway up it.",
+    "Wheels spinning? Cycle the diff locks before you reach for the winch.",
+    "Air the tyres down on rock and pump them back up for the road.",
+    "Use Practice Lines to learn the hardest section before a timed run."
+  ]
+}
