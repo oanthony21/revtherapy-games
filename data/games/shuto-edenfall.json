@@ -1,0 +1,34 @@
+{
+  "slug": "shuto-edenfall",
+  "order": 5,
+  "title": "SHUTO / EDENFALL",
+  "tagline": "Drift through a rain-soaked cyberpunk city under a giant mechanical dragon.",
+  "card_pitch": "Cyberpunk Tokyo, cockpit view, street races",
+  "genre": "Open world",
+  "view": "3D · cockpit view",
+  "platform": "Desktop",
+  "mobile": false,
+  "price": "Free",
+  "released": "2026-12-13",
+  "creator": { "name": "Token Gremlin", "url": "https://x.com/TokenGremlin" },
+  "play_url": "https://shuto-edenfall.tokengremlin.chatgpt.site/",
+  "images": {
+    "cover": "cover.webp",
+    "shots": ["shot-1.webp", "shot-2.webp", "shot-3.webp"]
+  },
+  "about": [
+    "SHUTO / EDENFALL drops you into Eden Falls, a cyberpunk take on Tokyo: neon signs reflected on wet tarmac, traffic and pedestrians, cherry trees, a waterfall in the middle of town and a huge mechanical dragon hanging over the boulevard. It's set in heavy rain, and the reflections are a big part of the show.",
+    "You start in free drive in an orange supercar, collecting drift points as you slide through the streets. Press R to start Neon Sprint, a street race against three rivals through the gates, with your position and time on screen.",
+    "Switch to the cockpit camera for a first-person view from behind the wheel, rear-view mirror and dials included."
+  ],
+  "controls": [["R", "Start the Neon Sprint race"], ["Q", "Next race"]],
+  "controls_note": "The creator hasn't listed the driving keys yet. The keys below are the ones shown on screen.",
+  "take": "Some of the best-looking streets of any browser game we've tried. The rain, the neon and the dragon make every drive look like a trailer, and the driving holds up too: the car has weight and drifts nicely. The cockpit view is a great touch for a free game.",
+  "likes": ["Great graphics and atmosphere", "Driving that feels right", "First-person cockpit view", "Drift points and a street race mode"],
+  "watch": ["Doesn't work properly on mobile", "Heavy rain and neon need a decent computer"],
+  "tips": [
+    "Try the cockpit view at least once: it's the most immersive way to drive the city.",
+    "Press R when you're ready for the Neon Sprint race.",
+    "Watch the turn arrow at the top of the screen during the race: it tells you how far the next turn is."
+  ]
+}
