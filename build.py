@@ -65,12 +65,13 @@ def nav():
  <a class="logo" href="{s['home_url']}"><span class="r">R</span><span class="n it">REV.<b>THERAPY</b></span></a>
  <button class="burger" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">&#9776;</button>
  <div class="links">
-  <a href="{s['home_url']}">Home</a>
-  <a href="{s['cars_url']}">Cars</a>
+  <a href="{s['cars_url']}">Car Vault</a>
+  <a href="{s['lab_url']}">Garage Lab</a>
   <a class="on" href="/">Games</a>
   <a href="{s['walls_url']}">Wallpapers</a>
   <a href="{s['videos_url']}">Videos</a>
   <a href="{s['blog_url']}">Blog</a>
+  <a href="{s['gear_url']}">Gear</a>
  </div>
 </div></nav>"""
 

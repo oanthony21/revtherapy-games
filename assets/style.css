@@ -136,3 +136,5 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 #lb{position:fixed;inset:0;background:rgba(0,0,0,.93);display:none;align-items:center;justify-content:center;z-index:50;cursor:zoom-out;padding:20px}
 #lb.on{display:flex}#lb img{max-width:min(1280px,96vw);max-height:90vh;border:1px solid var(--line)}
 .cnote{font-size:15px!important;color:var(--mut)!important;margin-bottom:14px!important}
+
+@media(min-width:821px) and (max-width:960px){.links{gap:18px}}
