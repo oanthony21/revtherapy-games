@@ -1,0 +1,34 @@
+{
+  "slug": "dirtbound",
+  "order": 4,
+  "title": "DirtBound",
+  "tagline": "A colourful low-poly rally game: gravel stages, a garage full of options and online races.",
+  "card_pitch": "Low-poly rally, multiplayer, deep customisation",
+  "genre": "Rally",
+  "view": "3D",
+  "platform": "Desktop & mobile",
+  "mobile": true,
+  "price": "Free",
+  "creator": { "name": "Luke Baffait & Victor Boutros", "url": "https://dirtbound.fr/" },
+  "play_url": "https://dirtbound.fr/",
+  "images": {
+    "cover": "cover.webp",
+    "shots": ["shot-1.webp", "shot-2.webp", "shot-3.webp"]
+  },
+  "about": [
+    "DirtBound is a rally game with a bright low-poly look. You pick a landscape and a stage length, roll out of the start gate and race the clock down gravel roads lined with pine trees, hay bales and cheering fans, with a small route map showing the bends ahead.",
+    "Stages are generated, so no two runs are the same. Beyond solo stages there's an endless mode, a daily challenge, a competitive mode with leaderboards, a track editor to build your own course, and multiplayer to race other players online.",
+    "The garage is where you spend the rest of your time: paint, liveries and parts to make your car your own. It runs on phones and tablets too, with touch steering and automatic acceleration."
+  ],
+  "controls_note": "On a phone or tablet you hold and slide to steer, and the car accelerates on its own.",
+  "controls": [["W A S D", "Drive"], ["Space", "Handbrake"], ["C", "Change camera"], ["R", "Back on the road (time penalty)"], ["Backspace", "Restart"], ["P", "Photo mode"], ["Esc", "Pause"]],
+  "take": "The most fun we've had in a browser rally game. It's quick to pick up, the handbrake slides feel great, and the garage gives you a reason to keep earning. Add multiplayer and a daily challenge, and it's an easy one to come back to every day.",
+  "likes": ["Fun from the very first stage", "Lots of car customisation", "Online multiplayer", "Plays easily on mobile"],
+  "watch": ["Touch controls are tricky to master", "Low-poly look, not realistic graphics"],
+  "tips": [
+    "Lift off the throttle before a bend and tap Space to swing the rear round.",
+    "Stuck in a ditch? R puts you back on the road, but it costs time.",
+    "On mobile, small slides work better than big swipes.",
+    "Try P for photo mode to grab a shot of your car mid-slide."
+  ]
+}
