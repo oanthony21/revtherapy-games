@@ -1,0 +1,45 @@
+{
+  "slug": "soma-drive",
+  "order": 8,
+  "title": "SoMa Drive",
+  "tagline": "Drive a black coupe through San Francisco's real SoMa streets, picking up riders and beating the clock.",
+  "card_pitch": "Real San Francisco streets, ride jobs, damage",
+  "genre": "Driving",
+  "view": "3D · cockpit view",
+  "platform": "Desktop & mobile",
+  "mobile": true,
+  "price": "Free",
+  "released": "2026-12-23",
+  "creator": { "name": "Hashim Khawaja", "url": "https://www.hashimkhawaja.com/" },
+  "play_url": "https://www.hashimkhawaja.com/drive-around-soma",
+  "images": {
+    "cover": "cover.webp",
+    "shots": ["shot-1.webp", "shot-2.webp", "shot-3.webp"]
+  },
+  "about": [
+    "SoMa Drive recreates San Francisco's South of Market district street by street: the Embarcadero along the bay with the Bay Bridge behind it, King Street, South Park and the blocks between 2nd and 4th. The streets and places are real; the traffic is made up, and there's plenty of it, from buses and trams to pedestrians on the waterfront.",
+    "You drive a black rear-engined coupe as a ride driver. A job card gives you a pick-up and a drop-off address, each ride pays a fare, and arriving on time earns a tip that shrinks with every bump along the way. Your earnings are saved in the browser, so each shift builds on the last.",
+    "Crashes leave their mark: bumpers come off, other cars crumple, and a Repair button appears when your car is damaged. Switch to the cockpit view for a first-person drive with a working dashboard and sat-nav screen."
+  ],
+  "controls_note": "On a phone or tablet you drive with the on-screen steering slider and the Gas, Brake and Drift buttons.",
+  "controls": [["W", "Gas"], ["S", "Brake"], ["Space", "Drift"]],
+  "take": "One of the best-looking games on our list, and one of the smoothest to drive. Cruising the Embarcadero with the Bay Bridge in the background feels like a real place, the ride jobs give every drive a goal, and crashes actually damage the car. It runs on mobile too, which makes it an easy one to pick up anywhere.",
+  "likes": ["Great graphics and real San Francisco streets", "Smooth, fun driving", "Crash damage on your car and others", "Plays on mobile"],
+  "watch": ["Small map: a few blocks of SoMa, not the whole city", "Bumps cut your tips, so careful driving pays"],
+  "tips": [
+    "Take it easy with passengers on board: every bump shrinks your tip.",
+    "Hit Repair after a crash before taking the next job.",
+    "Try the cockpit view on the Embarcadero for the best view of the Bay Bridge.",
+    "The speedo reads in mph: 50 mph is about 80 km/h."
+  ],
+  "seo_title": "SoMa Drive Game: Drive San Francisco Free on PC & Mobile | Rev.Therapy",
+  "seo_desc": "Play SoMa Drive free in your browser on PC or mobile: drive real San Francisco streets, pick up riders and beat the clock. Controls, tips and our take.",
+  "next": ["sete-colinas", "shuto-edenfall"],
+  "faq": [
+    ["Is SoMa Drive free?", "Yes. It runs in your browser with no account and no download. Press Play now and it opens on the creator's site in a new tab."],
+    ["Can you play SoMa Drive on mobile?", "Yes. On a phone or tablet you get an on-screen steering slider plus Gas, Brake and Drift buttons."],
+    ["What are the controls on PC?", "W is gas, S is brake and Space is drift. The buttons at the top left take a photo, reset the car and control the sound."],
+    ["Is SoMa Drive a real place?", "Yes. It's San Francisco's South of Market area, including the Embarcadero, King Street and South Park. The traffic and the ride companies are invented."],
+    ["Does your car get damaged?", "Yes. Crashes knock parts off your car and dent the others, and a Repair button appears when you need it."]
+  ]
+}
