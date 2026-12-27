@@ -115,6 +115,16 @@ aside{display:flex;flex-direction:column;gap:24px}
 .btn2{display:inline-flex;gap:10px;align-items:center;border:2px solid var(--red);padding:10px 20px;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;transition:background .15s}
 .btn2:hover{background:var(--red)}
 
+/* RIGHT UNDER PLAY + QUESTIONS */
+.next{margin-top:22px}.next h2{font-size:21px;margin-bottom:12px}
+.nx{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.nx a{display:block;background:var(--panel2);border:1px solid var(--line);transition:border-color .15s,transform .15s}
+.nx a:hover{border-color:var(--red);transform:translateY(-2px)}
+.nx img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.nx span{display:block;padding:10px 12px}.nx b{display:block;font-size:16px;line-height:1.25}.nx small{display:block;font-size:13px;color:var(--mut);margin-top:3px;line-height:1.35}
+@media(max-width:600px){.nx{grid-template-columns:1fr;gap:10px}.nx a{display:flex;align-items:center}.nx img{width:124px;flex:none}}
+.faq h3{font-size:18px;font-weight:700;margin:20px 0 6px}.faq h3:first-child{margin-top:0}
+
 /* INDEX GRID */
 .intro{color:#ccc;font-size:17px;max-width:660px;margin:36px 0 26px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}

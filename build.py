@@ -5,7 +5,7 @@ Usage:  python3 build.py
 Output: <slug>/index.html for each game, index.html (games list),
         sitemap.xml, robots.txt. Images live in img/<slug>/.
 """
-import json, glob, os, html, datetime
+import json, glob, os, html, datetime, re
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = json.load(open(os.path.join(ROOT, "site.json"), encoding="utf-8"))
@@ -89,8 +89,9 @@ def footer():
 
 def game_page(g, games):
     url = f"{SITE['base_url']}/{g['slug']}/"
-    title = f"{g['title']}: Free Browser {g['genre']} Game | Rev.Therapy Games"
-    desc = g["tagline"] + " Free to play in your browser, no download. Controls, screenshots and our take."
+    # optional per game: seo_title, seo_desc, next (slugs shown right under Play, plus the Dream Garage), faq ([question, answer])
+    title = g.get("seo_title") or f"{g['title']}: Free Browser {g['genre']} Game | Rev.Therapy Games"
+    desc = g.get("seo_desc") or g["tagline"] + " Free to play in your browser, no download. Controls, screenshots and our take."
     cover = img(g, g["images"]["cover"])
     play = play_link(g)
     rel = datetime.date.fromisoformat(g["released"]).strftime("%-d %b %Y") if g.get("released") else ""
@@ -125,6 +126,20 @@ def game_page(g, games):
     if g.get("tips"):
         tips = '   <section class="sec">\n    <h2 class="it">Tips</h2>\n    <ul class="tips">' + \
             "".join(f"<li>{E(t)}</li>" for t in g["tips"]) + "</ul>\n   </section>"
+
+    faq = ""
+    if g.get("faq"):
+        faq = '   <section class="sec">\n    <h2 class="it">Questions</h2>\n    <div class="faq">\n' + \
+            "\n".join(f'     <h3>{E(q)}</h3>\n     <p>{E(a)}</p>' for q, a in g["faq"]) + "\n    </div>\n   </section>"
+    nxt = ""
+    if g.get("next"):
+        by = {o["slug"]: o for o in games}
+        row = lambda href, src, alt, name, line, to: (
+            f'    <a href="{href}" data-umami-event="game-next" data-umami-event-to="{to}"><img src="{src}" alt="{E(alt)}" loading="lazy" width="640" height="360">'
+            f'<span><b>{E(name)}</b><small>{E(line)}</small></span></a>')
+        rows = [row(f"/{s}/", img(by[s], by[s]["images"]["cover"]), by[s]["title"] + " cover", by[s]["title"], by[s].get("card_pitch", by[s]["genre"]), s) for s in g["next"]]
+        rows.append(row(SITE["cars_url"] + "/garage/", "/assets/garage-tile.webp", "Dream Garage", "Dream Garage", "You have $1M. Which cars do you buy?", "garage"))
+        nxt = '   <div class="next">\n    <h2 class="it">Done driving? Try these</h2>\n    <div class="nx">\n' + "\n".join(rows) + "\n    </div>\n   </div>\n"
 
     others = [o for o in games if o["slug"] != g["slug"]][:4]
     if others:
@@ -165,7 +180,7 @@ def game_page(g, games):
     <p class="cta-note">Opens the official game site in a new tab &middot; made by <a href="{E(g['creator']['url'])}" target="_blank" rel="noopener">{E(g['creator']['name'])}</a></p>
 {mobile_warn}
    </div>
-
+{nxt}
    <div class="tiles">
     <div class="box tile">{ICONS['genre']}<div><small>Genre</small><b>{E(g['genre'])}</b></div></div>
     <div class="box tile">{ICONS['view']}<div><small>View</small><b>{E(g['view'])}</b></div></div>
@@ -203,7 +218,7 @@ def game_page(g, games):
      </div>
     </div>
    </section>
-{tips}
+{tips}{chr(10) + faq if faq else ""}
   </div>
 
   <aside>
@@ -272,15 +287,22 @@ def index_page(games):
 
 def main():
     games = load_games()
+    # sitemap dates only move for pages that really changed
+    today, sm_path = datetime.date.today().isoformat(), os.path.join(ROOT, "sitemap.xml")
+    dates = dict(re.findall(r"<loc>(.*?)</loc><lastmod>(.*?)</lastmod>", open(sm_path).read())) if os.path.exists(sm_path) else {}
+
+    def write(url, path, text):
+        if not os.path.exists(path) or open(path, encoding="utf-8").read() != text:
+            dates[url] = today
+            open(path, "w", encoding="utf-8").write(text)
     for g in games:
         out = os.path.join(ROOT, g["slug"])
         os.makedirs(out, exist_ok=True)
-        open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(game_page(g, games))
-    open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(index_page(games))
-    today = datetime.date.today().isoformat()
+        write(f"{SITE['base_url']}/{g['slug']}/", os.path.join(out, "index.html"), game_page(g, games))
+    write(SITE["base_url"] + "/", os.path.join(ROOT, "index.html"), index_page(games))
     urls = [SITE["base_url"] + "/"] + [f"{SITE['base_url']}/{g['slug']}/" for g in games]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
-        "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n"
+        "".join(f"  <url><loc>{u}</loc><lastmod>{dates.get(u, today)}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(sm)
     open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE['base_url']}/sitemap.xml\n")
     print(f"Built {len(games)} game page(s) + index; {len(urls)} sitemap URLs")
